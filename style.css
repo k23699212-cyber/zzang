@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #eef5ff;
+}
+
+/* 네비 */
+header {
+  background: #4a90e2;
+  padding: 15px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* 메인 */
+.hero {
+  text-align: center;
+  padding: 80px;
+}
+
+.preview {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* 프로젝트 탭 */
+.tab-menu {
+  display: flex;
+  justify-content: center;
+  margin: 30px;
+  gap: 10px;
+}
+
+.tab-menu button {
+  padding: 10px 15px;
+  border: none;
+  background: #4a90e2;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.image-box {
+  text-align: center;
+}
+
+.image-box img {
+  width: 400px;
+  border-radius: 15px;
+}
